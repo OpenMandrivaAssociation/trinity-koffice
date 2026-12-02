@@ -25,10 +25,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	3
+Release:	4
 Summary:	An integrated office suite
 Group:		Applications/Productivity
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
